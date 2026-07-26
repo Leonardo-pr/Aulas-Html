@@ -1,63 +1,169 @@
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <title>atividade</title>
-    <style>
-      * {
-margin: 0;
-padding: 0;
-box-sizing: border-box;
+<head>
+<meta charset="UTF-8">
+<title>Painel Administrativo</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
 }
-body {
-background-color: beige;
+
+body{
+    background-color: beige;
 }
-.menu {
-width: 220px;
-background: #091214c0;
-color: white;
-padding: 20px;
-min-height: 100vh;
+
+.container{
+    display:flex;
+    min-height:100vh;
 }
-h4{
-  font-size: larger;
+
+
+.sidebar{
+    width:220px;
+    background: #091214c0;
+    color:white;
+    padding:15px;
 }
-.menu a{
-   text-align: center;
-   display: flex;
-   color: white;
-   background-color: rgba(255, 235, 205, 0.158);
-   text-decoration: none;
-   width: 190px;
-   height: 45px;
-   border-radius: 10px;
-   display: block;
-   text-align: center;
-   font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+.sidebar h2{
+    margin-bottom:15px;
 }
-.painel{
-  background-color: white;
-  display: flexbox;
-  padding: 20px;
+
+.sidebar button{
+    width:100%;
+    padding:12px;
+    margin-bottom:10px;
+    border:none;
+    border-radius:5px;
+    background-color: rgba(255, 235, 205, 0.158);
+    color:white;
+    text-align:left;
+    cursor:pointer;
 }
-    </style>
-    <body>
-      <nav class="menu">
-        <h4>Menu</h4>
-        <br>
-        <a href="">Início</a>
-        <br>
-        <a href="">Perfil</a>
-        <br>
-        <a href="">Produtos</a>
-        <br>
-        <a href="">Clientes</a>
-        <br>
-        <a href="">Configurações</a>
-      </nav>
-      <div class="painel">
-        <h1>Painel Administrativo</h1>
-        <p>Exercicio de Flexbox</p>
-      </div>
-    </body>
-  </head>
+
+.sidebar button:hover{
+    background:#7a828d;
+}
+.content{
+    flex:1;
+    padding:15px;
+}
+
+.header{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+.header h1{
+    color:#222;
+    font-size:32px;
+}
+
+.header p{
+    color:#666;
+}
+
+.stats{
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.painel-card{
+    flex:1;
+    background:white;
+    padding:25px;
+    border-radius:8px;
+    text-align:center;
+}
+
+.painel-card h2{
+    font-size:30px;
+    color:#333;
+}
+
+.painel-card p{
+    color:#666;
+}
+
+
+.cards{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:110px;
+    height:80px;
+    border-radius:8px;
+    background:linear-gradient(
+        135deg,
+        #4e8cff,
+        #75a8ff
+    );
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>Menu</h2>
+
+        <button>Início</button>
+        <button>Perfil</button>
+        <button>Produtos</button>
+        <button>Clientes</button>
+        <button>Configurações</button>
+    </aside>
+
+    <main class="content">
+
+        <div class="header">
+            <h1>Painel Administrativo</h1>
+            <p>Exercício de Flexbox</p>
+        </div>
+
+        <div class="stats">
+
+            <div class="painel-card">
+                <h2>120</h2>
+                <p>Clientes</p>
+            </div>
+
+            <div class="painel-card">
+                <h2>35</h2>
+                <p>Pedidos</p>
+            </div>
+
+            <div class="painel-card">
+                <h2>18</h2>
+                <p>Produtos</p>
+            </div>
+
+        </div>
+
+        <div class="cards">
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+        </div>
+
+    </main>
+
+</div>
+
+</body>
 </html>
